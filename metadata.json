@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Hệ thống Quản lý Đào tạo",
+  "description": "Ứng dụng quản lý đào tạo chuyên nghiệp cho các cơ sở giáo dục, bao gồm quản lý giảng dạy, lịch học, thi cử và thanh toán.",
+  "requestFramePermissions": []
+}
